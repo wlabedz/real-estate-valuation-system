@@ -1,0 +1,12 @@
+application.properties
+.env
+*.env
+node_modules/
+dist/
+_pycache_/
+*.pyc
+.venv/
+*.log
+.vscode
+.idea/
+.DS_Store
